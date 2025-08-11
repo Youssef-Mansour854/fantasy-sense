@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/predictions/page": "app/predictions/page.js",
+  "/team-optimizer/page": "app/team-optimizer/page.js",
+  "/player-comparison/page": "app/player-comparison/page.js",
+  "/insights/page": "app/insights/page.js"
+}
